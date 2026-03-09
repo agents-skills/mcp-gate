@@ -1,0 +1,23 @@
+{
+  "name": "@agents-skills/mcp-gate",
+  "version": "1.0.0",
+  "description": "Stdio gate that fixes LLM parameter serialization in agent CLI tools (Amp, Claude Code, Cursor) - coerces string parameters to correct JSON types",
+  "type": "module",
+  "bin": {
+    "mcp-gate": "gate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agents-skills/mcp-gate.git"
+  },
+  "keywords": [
+    "mcp",
+    "gate",
+    "type-coercion",
+    "ampcode",
+    "claude-code",
+    "cursor",
+    "agent-cli"
+  ],
+  "license": "MIT"
+}
